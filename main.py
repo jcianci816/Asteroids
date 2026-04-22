@@ -16,6 +16,7 @@ def main():
 
     while True:
         screen.fill("black")
+        player.draw(screen)
         pygame.display.flip()
         log_state()
 
@@ -24,8 +25,7 @@ def main():
                 return
             
         dt = clock.tick(60)/1000
-        player.draw(screen)
-            
+        player.update(dt)    
 
 
 if __name__ == "__main__":
